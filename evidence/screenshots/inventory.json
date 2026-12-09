@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "file": "01-wechat-article.png",
+      "bytes": 171285
+    },
+    {
+      "file": "02-xhs-note.png",
+      "bytes": 305719
+    },
+    {
+      "file": "03-community-message.png",
+      "bytes": 101327
+    },
+    {
+      "file": "04-subscribe-message.png",
+      "bytes": 102741
+    },
+    {
+      "file": "05-wechat-article-long.png",
+      "bytes": 581935
+    },
+    {
+      "file": "06-xhs-note-long.png",
+      "bytes": 364195
+    },
+    {
+      "file": "07-community-message-long.png",
+      "bytes": 136067
+    },
+    {
+      "file": "08-subscribe-message-long.png",
+      "bytes": 213525
+    },
+    {
+      "file": "09-overflow-control.png",
+      "bytes": 213093
+    },
+    {
+      "file": "10-storybook-wechat-long.png",
+      "bytes": 581935
+    },
+    {
+      "file": "11-storybook-xhs-long.png",
+      "bytes": 364195
+    },
+    {
+      "file": "12-storybook-community-long.png",
+      "bytes": 135795
+    },
+    {
+      "file": "13-storybook-subscribe-long.png",
+      "bytes": 213791
+    },
+    {
+      "file": "14-storybook-wechat-empty.png",
+      "bytes": 67979
+    },
+    {
+      "file": "15-storybook-xhs-empty.png",
+      "bytes": 267162
+    },
+    {
+      "file": "16-storybook-community-empty.png",
+      "bytes": 56476
+    },
+    {
+      "file": "17-storybook-subscribe-empty.png",
+      "bytes": 63583
+    },
+    {
+      "file": "inventory.json",
+      "bytes": 1496
+    },
+    {
+      "file": "measurements.json",
+      "bytes": 14778
+    }
+  ]
+}

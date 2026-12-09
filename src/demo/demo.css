@@ -1,0 +1,20 @@
+.demo-stage {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+  padding: 0;
+  background: #f0f2f5;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.demo-column {
+  flex: 0 0 auto;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+}

@@ -1,0 +1,543 @@
+{
+  "capturedAt": "2026-12-09T16:29:29.513Z",
+  "viewport": {
+    "width": 375,
+    "height": 900,
+    "deviceScaleFactor": 2
+  },
+  "cases": [
+    {
+      "name": "01-wechat-article",
+      "note": "公众号文章 · 可读长文本，水印与时间戳可见",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": [
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          }
+        ]
+      }
+    },
+    {
+      "name": "02-xhs-note",
+      "note": "小红书笔记 · 可读长文本，封面示意与话题标签",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "name": "03-community-message",
+      "note": "社群消息 · 中档气泡，头像与 sender 可见",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": [
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          }
+        ]
+      }
+    },
+    {
+      "name": "04-subscribe-message",
+      "note": "订阅消息卡片 · 逐字段 label 与值",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          },
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "name": "05-wechat-article-long",
+      "note": "公众号文章 · 800+ 字中文串与英文长词",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": [
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          }
+        ]
+      }
+    },
+    {
+      "name": "06-xhs-note-long",
+      "note": "小红书笔记 · 10 个话题标签与长要点",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "name": "07-community-message-long",
+      "note": "社群消息 · 长档正文，气泡内滚动",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": [
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          },
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          },
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          },
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          }
+        ]
+      }
+    },
+    {
+      "name": "08-subscribe-message-long",
+      "note": "订阅消息卡片 · 超长字段值",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          },
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "name": "09-overflow-control",
+      "note": "反向对照：故意加 900px 区块，检测器必须判为溢出",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 1307,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": [
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "ops-preview-wechatarticlepreview--overflow-stress",
+      "name": "10-storybook-wechat-long",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": [
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ops-preview-xhsnotepreview--overflow-stress",
+      "name": "11-storybook-xhs-long",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "id": "ops-preview-communitymessagepreview--overflow-stress",
+      "name": "12-storybook-community-long",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": [
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          },
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          },
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          },
+          {
+            "text": "{{signup_link}}",
+            "tag": "SPAN",
+            "ariaDisabled": "true"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ops-preview-subscribemessagepreview--overflow-stress",
+      "name": "13-storybook-subscribe-long",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          },
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "id": "ops-preview-wechatarticlepreview--empty-fields",
+      "name": "14-storybook-wechat-empty",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "id": "ops-preview-xhsnotepreview--empty-fields",
+      "name": "15-storybook-xhs-empty",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    },
+    {
+      "id": "ops-preview-communitymessagepreview--empty-fields",
+      "name": "16-storybook-community-empty",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [],
+        "inlineTokens": []
+      }
+    },
+    {
+      "id": "ops-preview-subscribemessagepreview--empty-fields",
+      "name": "17-storybook-subscribe-empty",
+      "facts": {
+        "frameWidth": 375,
+        "frameScrollWidth": 373,
+        "frameClientWidth": 373,
+        "contentScrollWidth": 373,
+        "contentClientWidth": 373,
+        "documentScrollWidth": 375,
+        "stampVisible": true,
+        "stampText": "适用预览，未发布2026-12-09 15:00",
+        "offenders": [],
+        "offenderCount": 0,
+        "watermarkTiles": 9,
+        "linkStubs": [
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          },
+          {
+            "tag": "SPAN",
+            "ariaDisabled": "true",
+            "tabIndex": "-1",
+            "insideAnchor": false
+          }
+        ],
+        "inlineTokens": []
+      }
+    }
+  ]
+}

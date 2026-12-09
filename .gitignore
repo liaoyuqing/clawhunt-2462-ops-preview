@@ -1,0 +1,9 @@
+node_modules/
+dist/
+packages/ops-preview/dist/
+storybook-static/
+coverage/
+.DS_Store
+playwright-report/
+test-results/
+docs/checks/raw/

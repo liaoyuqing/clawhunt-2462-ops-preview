@@ -1,0 +1,5 @@
+# 日志说明：命令与输出逐字保留；仅把本机沙箱路径前缀替换为 <repo>。未改动的原始文件在 docs/checks/raw/ 本地保存。
+$ npx tsc -p packages/ops-preview/tsconfig.build.json
+
+
+EXIT=0

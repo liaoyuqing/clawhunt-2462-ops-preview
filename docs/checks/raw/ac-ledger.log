@@ -1,0 +1,141 @@
+$ node scripts/check-ac.mjs
+
+AC	状态项	期望值	实测值	证据文件	状态
+AC1	01-wechat-article 时间戳可见	true	true	evidence/screenshots/01-wechat-article.png	PASS
+AC1	01-wechat-article 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/01-wechat-article.png	PASS
+AC1	01-wechat-article 水印平铺块数	9	9	evidence/screenshots/01-wechat-article.png	PASS
+AC1	02-xhs-note 时间戳可见	true	true	evidence/screenshots/02-xhs-note.png	PASS
+AC1	02-xhs-note 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/02-xhs-note.png	PASS
+AC1	02-xhs-note 水印平铺块数	9	9	evidence/screenshots/02-xhs-note.png	PASS
+AC1	03-community-message 时间戳可见	true	true	evidence/screenshots/03-community-message.png	PASS
+AC1	03-community-message 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/03-community-message.png	PASS
+AC1	03-community-message 水印平铺块数	9	9	evidence/screenshots/03-community-message.png	PASS
+AC1	04-subscribe-message 时间戳可见	true	true	evidence/screenshots/04-subscribe-message.png	PASS
+AC1	04-subscribe-message 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/04-subscribe-message.png	PASS
+AC1	04-subscribe-message 水印平铺块数	9	9	evidence/screenshots/04-subscribe-message.png	PASS
+AC1	05-wechat-article-long 时间戳可见	true	true	evidence/screenshots/05-wechat-article-long.png	PASS
+AC1	05-wechat-article-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/05-wechat-article-long.png	PASS
+AC1	05-wechat-article-long 水印平铺块数	9	9	evidence/screenshots/05-wechat-article-long.png	PASS
+AC1	06-xhs-note-long 时间戳可见	true	true	evidence/screenshots/06-xhs-note-long.png	PASS
+AC1	06-xhs-note-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/06-xhs-note-long.png	PASS
+AC1	06-xhs-note-long 水印平铺块数	9	9	evidence/screenshots/06-xhs-note-long.png	PASS
+AC1	07-community-message-long 时间戳可见	true	true	evidence/screenshots/07-community-message-long.png	PASS
+AC1	07-community-message-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/07-community-message-long.png	PASS
+AC1	07-community-message-long 水印平铺块数	9	9	evidence/screenshots/07-community-message-long.png	PASS
+AC1	08-subscribe-message-long 时间戳可见	true	true	evidence/screenshots/08-subscribe-message-long.png	PASS
+AC1	08-subscribe-message-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/08-subscribe-message-long.png	PASS
+AC1	08-subscribe-message-long 水印平铺块数	9	9	evidence/screenshots/08-subscribe-message-long.png	PASS
+AC1	10-storybook-wechat-long 时间戳可见	true	true	evidence/screenshots/10-storybook-wechat-long.png	PASS
+AC1	10-storybook-wechat-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/10-storybook-wechat-long.png	PASS
+AC1	10-storybook-wechat-long 水印平铺块数	9	9	evidence/screenshots/10-storybook-wechat-long.png	PASS
+AC1	11-storybook-xhs-long 时间戳可见	true	true	evidence/screenshots/11-storybook-xhs-long.png	PASS
+AC1	11-storybook-xhs-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/11-storybook-xhs-long.png	PASS
+AC1	11-storybook-xhs-long 水印平铺块数	9	9	evidence/screenshots/11-storybook-xhs-long.png	PASS
+AC1	12-storybook-community-long 时间戳可见	true	true	evidence/screenshots/12-storybook-community-long.png	PASS
+AC1	12-storybook-community-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/12-storybook-community-long.png	PASS
+AC1	12-storybook-community-long 水印平铺块数	9	9	evidence/screenshots/12-storybook-community-long.png	PASS
+AC1	13-storybook-subscribe-long 时间戳可见	true	true	evidence/screenshots/13-storybook-subscribe-long.png	PASS
+AC1	13-storybook-subscribe-long 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/13-storybook-subscribe-long.png	PASS
+AC1	13-storybook-subscribe-long 水印平铺块数	9	9	evidence/screenshots/13-storybook-subscribe-long.png	PASS
+AC1	14-storybook-wechat-empty 时间戳可见	true	true	evidence/screenshots/14-storybook-wechat-empty.png	PASS
+AC1	14-storybook-wechat-empty 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/14-storybook-wechat-empty.png	PASS
+AC1	14-storybook-wechat-empty 水印平铺块数	9	9	evidence/screenshots/14-storybook-wechat-empty.png	PASS
+AC1	15-storybook-xhs-empty 时间戳可见	true	true	evidence/screenshots/15-storybook-xhs-empty.png	PASS
+AC1	15-storybook-xhs-empty 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/15-storybook-xhs-empty.png	PASS
+AC1	15-storybook-xhs-empty 水印平铺块数	9	9	evidence/screenshots/15-storybook-xhs-empty.png	PASS
+AC1	16-storybook-community-empty 时间戳可见	true	true	evidence/screenshots/16-storybook-community-empty.png	PASS
+AC1	16-storybook-community-empty 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/16-storybook-community-empty.png	PASS
+AC1	16-storybook-community-empty 水印平铺块数	9	9	evidence/screenshots/16-storybook-community-empty.png	PASS
+AC1	17-storybook-subscribe-empty 时间戳可见	true	true	evidence/screenshots/17-storybook-subscribe-empty.png	PASS
+AC1	17-storybook-subscribe-empty 时间戳文本	适用预览，未发布	适用预览，未发布	evidence/screenshots/17-storybook-subscribe-empty.png	PASS
+AC1	17-storybook-subscribe-empty 水印平铺块数	9	9	evidence/screenshots/17-storybook-subscribe-empty.png	PASS
+AC2	01-wechat-article 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/01-wechat-article.png	PASS
+AC2	01-wechat-article 文档 scrollWidth	375	375	evidence/screenshots/01-wechat-article.png	PASS
+AC2	01-wechat-article 越界内容元素数	0	0	evidence/screenshots/01-wechat-article.png	PASS
+AC2	01-wechat-article 手机框宽度	375	375	evidence/screenshots/01-wechat-article.png	PASS
+AC2	02-xhs-note 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/02-xhs-note.png	PASS
+AC2	02-xhs-note 文档 scrollWidth	375	375	evidence/screenshots/02-xhs-note.png	PASS
+AC2	02-xhs-note 越界内容元素数	0	0	evidence/screenshots/02-xhs-note.png	PASS
+AC2	02-xhs-note 手机框宽度	375	375	evidence/screenshots/02-xhs-note.png	PASS
+AC2	03-community-message 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/03-community-message.png	PASS
+AC2	03-community-message 文档 scrollWidth	375	375	evidence/screenshots/03-community-message.png	PASS
+AC2	03-community-message 越界内容元素数	0	0	evidence/screenshots/03-community-message.png	PASS
+AC2	03-community-message 手机框宽度	375	375	evidence/screenshots/03-community-message.png	PASS
+AC2	04-subscribe-message 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/04-subscribe-message.png	PASS
+AC2	04-subscribe-message 文档 scrollWidth	375	375	evidence/screenshots/04-subscribe-message.png	PASS
+AC2	04-subscribe-message 越界内容元素数	0	0	evidence/screenshots/04-subscribe-message.png	PASS
+AC2	04-subscribe-message 手机框宽度	375	375	evidence/screenshots/04-subscribe-message.png	PASS
+AC2	05-wechat-article-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/05-wechat-article-long.png	PASS
+AC2	05-wechat-article-long 文档 scrollWidth	375	375	evidence/screenshots/05-wechat-article-long.png	PASS
+AC2	05-wechat-article-long 越界内容元素数	0	0	evidence/screenshots/05-wechat-article-long.png	PASS
+AC2	05-wechat-article-long 手机框宽度	375	375	evidence/screenshots/05-wechat-article-long.png	PASS
+AC2	06-xhs-note-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/06-xhs-note-long.png	PASS
+AC2	06-xhs-note-long 文档 scrollWidth	375	375	evidence/screenshots/06-xhs-note-long.png	PASS
+AC2	06-xhs-note-long 越界内容元素数	0	0	evidence/screenshots/06-xhs-note-long.png	PASS
+AC2	06-xhs-note-long 手机框宽度	375	375	evidence/screenshots/06-xhs-note-long.png	PASS
+AC2	07-community-message-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/07-community-message-long.png	PASS
+AC2	07-community-message-long 文档 scrollWidth	375	375	evidence/screenshots/07-community-message-long.png	PASS
+AC2	07-community-message-long 越界内容元素数	0	0	evidence/screenshots/07-community-message-long.png	PASS
+AC2	07-community-message-long 手机框宽度	375	375	evidence/screenshots/07-community-message-long.png	PASS
+AC2	08-subscribe-message-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/08-subscribe-message-long.png	PASS
+AC2	08-subscribe-message-long 文档 scrollWidth	375	375	evidence/screenshots/08-subscribe-message-long.png	PASS
+AC2	08-subscribe-message-long 越界内容元素数	0	0	evidence/screenshots/08-subscribe-message-long.png	PASS
+AC2	08-subscribe-message-long 手机框宽度	375	375	evidence/screenshots/08-subscribe-message-long.png	PASS
+AC2	10-storybook-wechat-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/10-storybook-wechat-long.png	PASS
+AC2	10-storybook-wechat-long 文档 scrollWidth	375	375	evidence/screenshots/10-storybook-wechat-long.png	PASS
+AC2	10-storybook-wechat-long 越界内容元素数	0	0	evidence/screenshots/10-storybook-wechat-long.png	PASS
+AC2	10-storybook-wechat-long 手机框宽度	375	375	evidence/screenshots/10-storybook-wechat-long.png	PASS
+AC2	11-storybook-xhs-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/11-storybook-xhs-long.png	PASS
+AC2	11-storybook-xhs-long 文档 scrollWidth	375	375	evidence/screenshots/11-storybook-xhs-long.png	PASS
+AC2	11-storybook-xhs-long 越界内容元素数	0	0	evidence/screenshots/11-storybook-xhs-long.png	PASS
+AC2	11-storybook-xhs-long 手机框宽度	375	375	evidence/screenshots/11-storybook-xhs-long.png	PASS
+AC2	12-storybook-community-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/12-storybook-community-long.png	PASS
+AC2	12-storybook-community-long 文档 scrollWidth	375	375	evidence/screenshots/12-storybook-community-long.png	PASS
+AC2	12-storybook-community-long 越界内容元素数	0	0	evidence/screenshots/12-storybook-community-long.png	PASS
+AC2	12-storybook-community-long 手机框宽度	375	375	evidence/screenshots/12-storybook-community-long.png	PASS
+AC2	13-storybook-subscribe-long 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/13-storybook-subscribe-long.png	PASS
+AC2	13-storybook-subscribe-long 文档 scrollWidth	375	375	evidence/screenshots/13-storybook-subscribe-long.png	PASS
+AC2	13-storybook-subscribe-long 越界内容元素数	0	0	evidence/screenshots/13-storybook-subscribe-long.png	PASS
+AC2	13-storybook-subscribe-long 手机框宽度	375	375	evidence/screenshots/13-storybook-subscribe-long.png	PASS
+AC2	14-storybook-wechat-empty 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/14-storybook-wechat-empty.png	PASS
+AC2	14-storybook-wechat-empty 文档 scrollWidth	375	375	evidence/screenshots/14-storybook-wechat-empty.png	PASS
+AC2	14-storybook-wechat-empty 越界内容元素数	0	0	evidence/screenshots/14-storybook-wechat-empty.png	PASS
+AC2	14-storybook-wechat-empty 手机框宽度	375	375	evidence/screenshots/14-storybook-wechat-empty.png	PASS
+AC2	15-storybook-xhs-empty 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/15-storybook-xhs-empty.png	PASS
+AC2	15-storybook-xhs-empty 文档 scrollWidth	375	375	evidence/screenshots/15-storybook-xhs-empty.png	PASS
+AC2	15-storybook-xhs-empty 越界内容元素数	0	0	evidence/screenshots/15-storybook-xhs-empty.png	PASS
+AC2	15-storybook-xhs-empty 手机框宽度	375	375	evidence/screenshots/15-storybook-xhs-empty.png	PASS
+AC2	16-storybook-community-empty 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/16-storybook-community-empty.png	PASS
+AC2	16-storybook-community-empty 文档 scrollWidth	375	375	evidence/screenshots/16-storybook-community-empty.png	PASS
+AC2	16-storybook-community-empty 越界内容元素数	0	0	evidence/screenshots/16-storybook-community-empty.png	PASS
+AC2	16-storybook-community-empty 手机框宽度	375	375	evidence/screenshots/16-storybook-community-empty.png	PASS
+AC2	17-storybook-subscribe-empty 内容区 scrollWidth-clientWidth	<=1	<=1	evidence/screenshots/17-storybook-subscribe-empty.png	PASS
+AC2	17-storybook-subscribe-empty 文档 scrollWidth	375	375	evidence/screenshots/17-storybook-subscribe-empty.png	PASS
+AC2	17-storybook-subscribe-empty 越界内容元素数	0	0	evidence/screenshots/17-storybook-subscribe-empty.png	PASS
+AC2	17-storybook-subscribe-empty 手机框宽度	375	375	evidence/screenshots/17-storybook-subscribe-empty.png	PASS
+AC2	反向对照 故意 900px 区块使文档宽度超标	true	true	evidence/screenshots/09-overflow-control.png	PASS
+AC2	反向对照 同页面正常预览仍不超标	true	true	evidence/screenshots/09-overflow-control.png	PASS
+AC3	01-wechat-article 不可点击按钮数量	>=1	>=1	evidence/screenshots/01-wechat-article.png	PASS
+AC3	01-wechat-article 全部为 SPAN 且 aria-disabled=true	true	true	evidence/screenshots/01-wechat-article.png	PASS
+AC3	01-wechat-article 全部不在 a 内且 tabindex=-1	true	true	evidence/screenshots/01-wechat-article.png	PASS
+AC3	02-xhs-note 不可点击按钮数量	>=1	>=1	evidence/screenshots/02-xhs-note.png	PASS
+AC3	02-xhs-note 全部为 SPAN 且 aria-disabled=true	true	true	evidence/screenshots/02-xhs-note.png	PASS
+AC3	02-xhs-note 全部不在 a 内且 tabindex=-1	true	true	evidence/screenshots/02-xhs-note.png	PASS
+AC3	03-community-message 不可点击按钮数量	>=1	>=1	evidence/screenshots/03-community-message.png	PASS
+AC3	03-community-message 全部为 SPAN 且 aria-disabled=true	true	true	evidence/screenshots/03-community-message.png	PASS
+AC3	03-community-message 全部不在 a 内且 tabindex=-1	true	true	evidence/screenshots/03-community-message.png	PASS
+AC3	04-subscribe-message 不可点击按钮数量	>=1	>=1	evidence/screenshots/04-subscribe-message.png	PASS
+AC3	04-subscribe-message 全部为 SPAN 且 aria-disabled=true	true	true	evidence/screenshots/04-subscribe-message.png	PASS
+AC3	04-subscribe-message 全部不在 a 内且 tabindex=-1	true	true	evidence/screenshots/04-subscribe-message.png	PASS
+AC3	03-community-message 内联变量节点为不可点击 SPAN	true	true	evidence/screenshots/03-community-message.png	PASS
+AC4	快照断言总数	8	8	docs/checks/vitest.log	PASS
+AC4	快照匹配数	8	8	docs/checks/vitest.log	PASS
+AC4	快照失败标记	false	false	docs/checks/vitest.log	PASS
+AC4	测试文件数	3	3	docs/checks/vitest.log	PASS
+AC4	失败测试文件数	0	0	docs/checks/vitest.log	PASS
+AC4	失败测试用例数	0	0	docs/checks/vitest.log	PASS
+AC4	通过测试用例数	27	27	docs/checks/vitest.log	PASS
+
+SUMMARY total=134 pass=134 fail=0
+
+EXIT=0

@@ -1,0 +1,17 @@
+$ node scripts/list-stories.mjs
+
+STORYBOOK_TOTAL=16 STORIES=12 DOCS=4
+ops-preview-communitymessagepreview--readable-copy	Ops Preview/CommunityMessagePreview	Readable Copy
+ops-preview-communitymessagepreview--overflow-stress	Ops Preview/CommunityMessagePreview	超长文本边界
+ops-preview-communitymessagepreview--empty-fields	Ops Preview/CommunityMessagePreview	空字段边界
+ops-preview-subscribemessagepreview--readable-copy	Ops Preview/SubscribeMessagePreview	Readable Copy
+ops-preview-subscribemessagepreview--overflow-stress	Ops Preview/SubscribeMessagePreview	超长文本边界
+ops-preview-subscribemessagepreview--empty-fields	Ops Preview/SubscribeMessagePreview	空字段边界
+ops-preview-wechatarticlepreview--readable-copy	Ops Preview/WechatArticlePreview	Readable Copy
+ops-preview-wechatarticlepreview--overflow-stress	Ops Preview/WechatArticlePreview	超长文本边界
+ops-preview-wechatarticlepreview--empty-fields	Ops Preview/WechatArticlePreview	空字段边界
+ops-preview-xhsnotepreview--readable-copy	Ops Preview/XhsNotePreview	Readable Copy
+ops-preview-xhsnotepreview--overflow-stress	Ops Preview/XhsNotePreview	超长文本边界
+ops-preview-xhsnotepreview--empty-fields	Ops Preview/XhsNotePreview	空字段边界
+
+EXIT=0
