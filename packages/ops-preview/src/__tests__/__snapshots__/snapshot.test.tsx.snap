@@ -159,7 +159,7 @@ exports[`AC4 - snapshot tests for the four preview components > CommunityMessage
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"
@@ -361,7 +361,7 @@ exports[`AC4 - snapshot tests for the four preview components > CommunityMessage
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"
@@ -528,7 +528,7 @@ exports[`AC4 - snapshot tests for the four preview components > SubscribeMessage
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"
@@ -775,7 +775,7 @@ exports[`AC4 - snapshot tests for the four preview components > SubscribeMessage
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"
@@ -945,7 +945,7 @@ exports[`AC4 - snapshot tests for the four preview components > WechatArticlePre
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"
@@ -1155,7 +1155,7 @@ exports[`AC4 - snapshot tests for the four preview components > WechatArticlePre
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"
@@ -1317,7 +1317,7 @@ exports[`AC4 - snapshot tests for the four preview components > XhsNotePreview m
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"
@@ -1514,7 +1514,7 @@ exports[`AC4 - snapshot tests for the four preview components > XhsNotePreview m
       <span
         class="ops-stamp__text"
       >
-        适用预览，未发布
+        草稿预览，未发布
       </span>
       <span
         class="ops-stamp__time"

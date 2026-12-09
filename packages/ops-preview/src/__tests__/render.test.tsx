@@ -14,7 +14,8 @@ import {
 } from "../fixtures/samples";
 import { assertLinkStubIsInert, expectNoNavigation } from "./inertProbe";
 
-const STAMP_TEXT = "适用预览，未发布";
+// One phrase only: the acceptance criterion fixes the watermark wording, so the
+// tiled layer and the footer stamp share the same constant.
 const WATERMARK_TEXT = "草稿预览，未发布";
 
 describe("AC1 - every preview shows the not-published stamp", () => {
@@ -26,13 +27,13 @@ describe("AC1 - every preview shows the not-published stamp", () => {
   ] as const;
 
   for (const [name, mount] of cases) {
-    it(`${name} renders a visible "${STAMP_TEXT}" stamp`, () => {
+    it(`${name} renders a visible "${WATERMARK_TEXT}" stamp`, () => {
       const { unmount } = mount();
       const stamp = screen.getByTestId("preview-stamp");
       expect(stamp).toBeVisible();
-      expect(stamp).toHaveTextContent(STAMP_TEXT);
+      expect(stamp).toHaveTextContent(WATERMARK_TEXT);
       expect(within(stamp).getByTestId("preview-stamp-time")).toHaveTextContent(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/);
-      // The tiled watermark carries the spec wording; the stamp carries the review wording.
+      // Both the tiled layer and the footer stamp use the same single phrase.
       expect(screen.getByTestId("watermark")).toHaveTextContent(WATERMARK_TEXT);
       expect(screen.getByTestId("watermark").querySelectorAll(".ops-watermark__tile")).toHaveLength(9);
       unmount();

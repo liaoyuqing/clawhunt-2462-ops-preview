@@ -65,7 +65,7 @@ node scripts/check-ac.mjs        # 生成 docs/checks/ac-states.log，134 行断
 测试覆盖要点：
 
 - **快照**：四个组件各两条，一条是「可读长文本」，一条是「空字符串 / 空数组」，快照文件在 `packages/ops-preview/src/__tests__/__snapshots__/` 下入库。
-- **水印**：四个组件都断言「适用预览，未发布」时间戳可见，且水印层 9 个平铺文字块存在。
+- **水印**：四个组件都断言页脚时间戳条可见且文案为「草稿预览，未发布」，同时断言水印层 9 个平铺文字块存在且文案一致（全仓只有这一个水印文案）。
 - **不可点击**：`{{signup_link}}` 断言 `tagName === "SPAN"`、`aria-disabled="true"`、`tabindex="-1"`、`closest("a") === null`、点击后 `window.location.href` 不变；另有一条**反向对照**把同样的断言套在真 `<a href>` 上，必须抛错才算通过。
 - **三档切换**：社群消息的短 / 中 / 长切换、受控回调、长档滚动样式。
 

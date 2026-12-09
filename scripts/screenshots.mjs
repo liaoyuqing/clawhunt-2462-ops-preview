@@ -37,7 +37,7 @@ async function measure(page) {
       contentScrollWidth: content.scrollWidth,
       contentClientWidth: content.clientWidth,
       documentScrollWidth: document.documentElement.scrollWidth,
-      stampVisible: !!stamp && stampText.includes("适用预览，未发布"),
+      stampVisible: !!stamp && stampText.includes("草稿预览，未发布"),
       stampText,
       offenders: offenders.slice(0, 6),
       offenderCount: offenders.length,

@@ -16,7 +16,7 @@ function row(ac, item, expected, actual, evidence) {
   rows.push({ ac, item, expected, actual, evidence, status: pass ? "PASS" : "FAIL" });
 }
 
-const STAMP = "适用预览，未发布";
+const STAMP = "草稿预览，未发布";
 const all = [...measurements.cases, ...measurements.stories];
 const contentCases = all.filter((c) => c.name !== "09-overflow-control");
 const control = measurements.cases.find((c) => c.name === "09-overflow-control");

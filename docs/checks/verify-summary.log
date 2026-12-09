@@ -1,12 +1,12 @@
 # 日志说明：命令与输出逐字保留；仅把本机沙箱路径前缀替换为 <repo>。未改动的原始文件在 docs/checks/raw/ 本地保存。
-VERIFY_RUN_AT=2026-12-09T16:29:30.041Z
-STEP eslint EXIT=0 MS=2597 LOG=docs/checks/eslint.log
-STEP typecheck EXIT=0 MS=2878 LOG=docs/checks/typecheck.log
-STEP build:package EXIT=0 MS=3217 LOG=docs/checks/build-package.log
-STEP build:vite EXIT=0 MS=4381 LOG=docs/checks/build-vite.log
-STEP build:storybook EXIT=0 MS=19987 LOG=docs/checks/build-storybook.log
-STEP storybook:list EXIT=0 MS=273 LOG=docs/checks/storybook-stories.log
-STEP test EXIT=0 MS=11494 LOG=docs/checks/vitest.log
-STEP screenshots EXIT=0 MS=32050 LOG=docs/checks/screenshots.log
-STEP ac-ledger EXIT=0 MS=264 LOG=docs/checks/ac-ledger.log
+VERIFY_RUN_AT=2026-12-09T17:37:43.005Z
+STEP eslint EXIT=0 MS=14088 LOG=docs/checks/eslint.log
+STEP typecheck EXIT=0 MS=6655 LOG=docs/checks/typecheck.log
+STEP build:package EXIT=0 MS=2442 LOG=docs/checks/build-package.log
+STEP build:vite EXIT=0 MS=3975 LOG=docs/checks/build-vite.log
+STEP build:storybook EXIT=0 MS=16053 LOG=docs/checks/build-storybook.log
+STEP storybook:list EXIT=0 MS=260 LOG=docs/checks/storybook-stories.log
+STEP test EXIT=0 MS=13210 LOG=docs/checks/vitest.log
+STEP screenshots EXIT=0 MS=32211 LOG=docs/checks/screenshots.log
+STEP ac-ledger EXIT=0 MS=812 LOG=docs/checks/ac-ledger.log
 SUMMARY steps=9 failed=0

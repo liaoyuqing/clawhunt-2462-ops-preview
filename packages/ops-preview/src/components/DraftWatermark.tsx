@@ -7,6 +7,9 @@ export interface PreviewStampProps {
   previewedAt?: string;
 }
 
+/** The single approved watermark phrase required by the acceptance criteria. */
+export const WATERMARK_TEXT = "草稿预览，未发布";
+
 const TILES = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 
 /**
@@ -16,10 +19,10 @@ const TILES = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 export function DraftWatermark() {
   return (
     <div className="ops-watermark-layer" data-testid="watermark-layer">
-      <div className="ops-watermark" data-testid="watermark" aria-label="草稿预览，未发布">
+      <div className="ops-watermark" data-testid="watermark" aria-label={WATERMARK_TEXT}>
         {TILES.map((index) => (
           <span className="ops-watermark__tile" key={`tile-${index}`}>
-            草稿预览，未发布
+            {WATERMARK_TEXT}
           </span>
         ))}
       </div>
@@ -29,12 +32,13 @@ export function DraftWatermark() {
 
 /**
  * Footer stamp. It sits below the preview area in normal flow, so it is always
- * fully visible and never covers copy.
+ * fully visible and never covers copy. It repeats the single approved wording
+ * ("草稿预览，未发布") so the whole preview carries exactly one watermark phrase.
  */
 export function PreviewStamp({ previewedAt = "2026-12-09 15:00" }: PreviewStampProps) {
   return (
     <div className="ops-stamp" data-testid="preview-stamp" role="note">
-      <span className="ops-stamp__text">适用预览，未发布</span>
+      <span className="ops-stamp__text">{WATERMARK_TEXT}</span>
       <span className="ops-stamp__time" data-testid="preview-stamp-time">
         {previewedAt}
       </span>
